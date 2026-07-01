@@ -1,6 +1,9 @@
 {
   "name": "express-rest-api-2018",
   "main": "dist/index.js",
+  "engines": {
+    "node": ">=8.9.4"
+  },
   "scripts": {
     "postinstall": "yarn flow:install:typed",
     "build": "babel src --out-dir dist/src --ignore spec.js && babel config --out-dir dist/config --copy-files",
