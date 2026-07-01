@@ -5,7 +5,6 @@
     "node": ">=22"
   },
   "scripts": {
-    "postinstall": "echo 'skipping flow-typed install'",
     "build": "babel src --out-dir dist/src --ignore '**/*.spec.js' && babel config --out-dir dist/config --copy-files",
     "start:dev": "NODE_ENV=development && yarn db:migrate && nodemon --exec babel-node src/index.js",
     "start:stg": "NODE_ENV=staging && yarn build && yarn db:migrate && babel-node dist/src/index.js",
@@ -16,36 +15,28 @@
     "docker:prod": "docker-compose -f docker-compose.yml -f docker-compose.prod.yml up",
     "db": "sequelize --config config/db.js",
     "db:migrate": "yarn db db:migrate",
-    "flow": "flow",
-    "flow:install:typed": "flow-typed install",
     "test": "yarn test:lint && yarn test:unit",
     "test:unit": "yarn mocha 'src/**/*.spec.js'",
     "test:unit:target": "yarn mocha",
     "test:lint": "eslint ./src/",
-    "mocha": "NODE_ENV=test mocha --require @babel/register --require @babel/polyfill --timeout 20000 --exit"
+    "mocha": "NODE_ENV=test mocha --require @babel/register --timeout 20000 --exit"
   },
   "devDependencies": {
     "@babel/cli": "^7.24.0",
     "@babel/core": "^7.24.0",
     "@babel/eslint-parser": "^7.24.0",
     "@babel/node": "^7.24.0",
-    "@babel/plugin-proposal-class-properties": "^7.18.0",
-    "@babel/plugin-proposal-object-rest-spread": "^7.20.0",
-    "@babel/polyfill": "^7.12.1",
+    "@babel/plugin-transform-class-properties": "^7.24.0",
+    "@babel/plugin-transform-object-rest-spread": "^7.24.0",
     "@babel/preset-env": "^7.24.0",
     "@babel/preset-flow": "^7.24.0",
     "@babel/register": "^7.24.0",
-    "eslint": "^4.9.0",
-    "eslint-config-airbnb": "16.1.0",
-    "eslint-plugin-flowtype": "^2.44.0",
-    "eslint-plugin-import": "^2.7.0",
-    "eslint-plugin-jsx-a11y": "^6.0.2",
-    "eslint-plugin-react": "^7.4.0",
-    "flow-bin": "^0.65.0",
-    "flow-typed": "^2.4.0",
-    "mocha": "^5.0.1",
-    "nodemon": "^1.15.0",
-    "supertest": "^3.0.0"
+    "eslint": "^8.56.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.29.0",
+    "mocha": "^10.7.0",
+    "nodemon": "^3.1.0",
+    "supertest": "^6.3.0"
   },
   "dependencies": {
     "dotenv": "^16.4.0",

@@ -13,8 +13,8 @@ const createPaginationResponse = (page: number, perPage: number, totalCount: num
   }
   return {
     total_count: totalCount,
-    total_page: totalCount % perPage === 0 ?
-      totalCount / perPage : (Math.floor(totalCount / perPage)) + 1,
+    total_page: totalCount % perPage === 0
+      ? totalCount / perPage : (Math.floor(totalCount / perPage)) + 1,
     current_page: page,
   };
 };
@@ -78,8 +78,8 @@ const getParameterErrorResponse = (errors: Array<any>) => {
 
 const handleSequelizeError = (res: $Response, error: Object) => {
   if (
-    error.name === SEQUELIZE_VALIDATION_ERROR ||
-    error.name === SEQUELIZE_UNIQUE_CONSTRAINT_ERROR
+    error.name === SEQUELIZE_VALIDATION_ERROR
+    || error.name === SEQUELIZE_UNIQUE_CONSTRAINT_ERROR
   ) {
     responseBadRequest(
       res,

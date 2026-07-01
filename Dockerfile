@@ -13,5 +13,5 @@ RUN apt-get update && \
 RUN corepack enable && corepack prepare yarn@1.22.22 --activate
 
 WORKDIR /app
-COPY package.json yarn.lock* .flowconfig /app/
+COPY package.json yarn.lock* /app/
 RUN yarn --pure-lockfile || yarn install

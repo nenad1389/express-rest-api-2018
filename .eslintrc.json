@@ -1,16 +1,9 @@
 {
-  "extends": "airbnb",
+  "extends": "airbnb-base",
   "parser": "@babel/eslint-parser",
-  "plugins": [
-    "flowtype"
-  ],
   "env": {
     "node": true,
     "mocha": true
-  },
-  "globals": {
-    "Generator": true,
-    "$Keys": true
   },
   "rules": {
     "no-alert": 0,
