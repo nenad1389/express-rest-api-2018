@@ -48,15 +48,13 @@
     "supertest": "^3.0.0"
   },
   "dependencies": {
-    "bluebird": "^3.5.1",
-    "body-parser": "^1.18.2",
-    "dotenv": "^5.0.0",
-    "express": "^4.16.2",
-    "express-validator": "^5.0.3",
-    "lodash": "^4.17.5",
-    "morgan": "^1.9.0",
-    "mysql2": "^1.5.2",
-    "sequelize": "^4.33.4",
-    "sequelize-cli": "^4.0.0"
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "express-validator": "^7.2.0",
+    "lodash": "^4.17.21",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.11.0",
+    "sequelize": "^6.37.0",
+    "sequelize-cli": "^6.6.0"
   }
 }

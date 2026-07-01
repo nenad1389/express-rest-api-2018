@@ -23,6 +23,7 @@ export default (sequelize: Sequelize, dataTypes: DataTypes) => {
         .config,
     },
   }, {
+    tableName: 'Posts',
     underscored: true,
   });
   Post.associate = () => {
