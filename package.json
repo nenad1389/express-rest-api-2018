@@ -2,7 +2,7 @@
   "name": "express-rest-api-2018",
   "main": "dist/index.js",
   "engines": {
-    "node": ">=8.9.4"
+    "node": ">=22"
   },
   "scripts": {
     "postinstall": "echo 'skipping flow-typed install'",
