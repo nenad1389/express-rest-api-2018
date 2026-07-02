@@ -1,4 +1,6 @@
 {
-  "presets": ["flow", "latest"],
-  "plugins": ["transform-class-properties", "transform-object-rest-spread"]
+  "presets": [
+    ["@babel/preset-env", { "targets": { "node": "22" } }],
+    "@babel/preset-flow"
+  ]
 }
