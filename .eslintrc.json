@@ -1,16 +1,13 @@
 {
-  "extends": "airbnb",
-  "parser": "babel-eslint",
-  "plugins": [
-    "flowtype"
-  ],
+  "extends": "airbnb-base",
+  "parserOptions": {
+    "ecmaVersion": 2022,
+    "sourceType": "module"
+  },
   "env": {
     "node": true,
-    "mocha": true
-  },
-  "globals": {
-    "Generator": true,
-    "$Keys": true
+    "mocha": true,
+    "es2022": true
   },
   "rules": {
     "no-alert": 0,

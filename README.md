@@ -7,12 +7,11 @@ Boilerplate/Starter Project for building RESTful API using Node.js, Express and 
 
 ## Features
 
-- [Node v8.9.4](https://nodejs.org/en/)
+- [Node v22 LTS](https://nodejs.org/en/)
 - [Express](http://expressjs.com/)
 - [Docker](https://www.docker.com/)
 - [Yarn](https://yarnpkg.com/en/)
 - [Babel](https://babeljs.io/)
-- [Flow](https://flow.org/)
 - [MySQL](https://www.mysql.com/)
 - [Sequelize](http://docs.sequelizejs.com/)
 - Testing
@@ -80,8 +79,6 @@ root:/app# yarn test:unit:target ./path/to/file.js
 root:/app# yarn test:unit:target debug ./path/to/file.js
 # linting
 root:/app# yarn test:lint
-# flow
-root:/app# yarn flow
 ```
 
 ## Database
